@@ -1,6 +1,6 @@
 # Fuzzy Macro AI Models License
 
-Copyright (c) 2026 Logan and Fuzzy-Team. All rights reserved.
+Copyright (c) 2026-2027 Logan and Fuzzy-Team. All rights reserved.
 
 ## What this covers
 
@@ -27,3 +27,13 @@ Without written permission from Logan or Fuzzy-Team, you may not:
 The models are provided as is, with no warranty of any kind. Logan and Fuzzy-Team are not liable for any damage or loss that comes from using them.
 
 If you break these terms, your permission to use the models ends and you must delete your copies.
+
+## Authorized users and exceptions
+
+Individuals and organizations listed in [AUTHORIZED_USERS.md](AUTHORIZED_USERS.md) are granted permission to use the models solely for their specified use cases and subject to any listed conditions.
+
+These permissions are non-exclusive, non-transferable, and limited to the individual or organization listed. All other restrictions in this license remain in effect unless explicitly waived.
+
+Logan and Fuzzy-Team reserve the right to modify or revoke these permissions at any time. Upon revocation, the authorized party must cease the applicable use and delete any copies no longer permitted under this license.
+
+Permission granted to one individual or organization does not constitute permission for any other party.
